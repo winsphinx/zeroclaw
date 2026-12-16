@@ -1,8 +1,9 @@
 name: Build zeroclaw (ARM64 + AMD64)
 
 on:
-  # 手动触发
   workflow_dispatch:
+  push:
+    branches: [master]
 
 env:
   CARGO_TERM_COLOR: always
